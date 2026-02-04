@@ -1,0 +1,35 @@
+.bulletButton {
+    width: 250px;
+    aspect-ratio: 3.13;
+    background-image: url("../../../assets/image/bullet-button.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    color: var(--color-primary);
+}
+
+.bulletButton:hover,
+.active {
+    background-image: url("../../../assets/image/bullet-button-active.svg");
+    color: var(--color-secondary);
+}
+
+@media (max-width: 850px) {
+    .bulletButton {
+        width: 200px;
+    }
+}
+
+@media (max-width: 676px) {
+    .bulletButton {
+        width: 150px;
+    }
+}
+
+
+@media (max-width: 525px) {
+    .bulletButton {
+        width: 100px;
+    }
+}

@@ -1,0 +1,78 @@
+.gameRulesContainer {
+    height: 100svh;
+    width: 100svw;
+    background-image: radial-gradient(circle, rgba(0, 0, 0, 0.42) 0%, rgba(255, 255, 255, 0) 100%),
+        url("../../../assets/image/background-large.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    font-size: 2rem;
+}
+
+.indicator {
+    width: 20px;
+    height: 20px;
+    background-image: url("../../../assets/image/indicator.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.rulesText {
+    max-width: 62.5svw;
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    line-height: 1.20;
+    text-align: center;
+
+}
+
+.underline {
+    display: block;
+    height: 1px;
+    background-color: var(--color-primary);
+    width: 70%;
+}
+
+
+@media (max-width: 850px) {
+    .rulesText {
+        max-width: 90svw;
+    }
+}
+
+@media (max-width: 676px) {
+    .rulesText {
+        font-size: 1.2rem;
+    }
+
+    .indicator {
+        height: 15px;
+        width: 15px;
+    }
+}
+
+@media (max-width: 525px) {
+    .rulesText {
+        font-size: 1rem;
+    }
+
+    .indicator {
+        height: 10px;
+        width: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .gameRulesContainer {
+        gap: 1.5rem;
+    }
+
+
+}

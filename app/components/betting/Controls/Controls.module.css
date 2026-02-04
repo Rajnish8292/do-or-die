@@ -1,0 +1,31 @@
+.controlsContainer {
+    height: 100svh;
+    width: 100svw;
+    background: transparent;
+    /* background-image: url("../../../assets/image/background-large.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+    position: fixed;
+    z-index: 100;
+    gap: 1rem;
+    font-size: 2rem;
+}
+
+.controlItem[data-control="volume"] {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+}
+
+.controlItem[data-control="menu"] {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
+.controlItem[data-control="shoot"] {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+}

@@ -1,0 +1,28 @@
+.startButton {
+    width: 270px;
+    aspect-ratio: 270/79.8;
+    background-image: url("../../../assets/image/start-button.svg");
+    background-size: 95%;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    color: var(--color-secondary);
+}
+
+@media (max-width: 850px) {
+    .startButton {
+        width: 230px;
+    }
+}
+
+@media (max-width: 676px) {
+    .startButton {
+        width: 180px;
+    }
+}
+
+@media (max-width: 525px) {
+    .startButton {
+        width: 130px;
+    }
+}

@@ -1,0 +1,19 @@
+.menuButton {
+    width: 88px;
+    height: 80px;
+    background-image: url("../../../assets/image/menu-button.svg");
+    background-size: 85%;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+
+
+
+@media (max-width: 525px) {
+    .menuButton {
+        width: 78px;
+        height: 70px;
+    }
+}
